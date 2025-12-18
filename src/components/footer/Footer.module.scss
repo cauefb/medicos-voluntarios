@@ -1,0 +1,101 @@
+
+
+footer {
+    background-color: #0B0B0B;
+    color: white; 
+
+    h3, .titulo {
+        font-size: 1rem;
+        padding: 16px 0;
+    }
+
+    .titulo{
+        display: flex;
+    }
+    img{
+        padding-right: 10px;
+    }
+    p {
+        font-size: 0.75rem;
+    }
+}
+
+.footerCima {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 2.7% 5%;
+}
+
+.footerMain {
+    margin: 0 17px;
+
+    .titulo {
+        h1{
+            font-size: 1.1rem;
+            padding-top: 6px;
+        }
+        margin-bottom: 16px;
+        .links {
+            h1 {
+                color: white;
+                font-size: 1rem;
+            }
+        }
+    }
+}
+
+.contato {
+    margin: 0 17px;
+    .linkRedes {
+        
+        .card {
+           // background-color: #0B0B0B;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        
+            img {
+                margin-right: 8px;
+            }
+        }
+    }
+}
+
+.social {
+    background-color: #0B0B0B;
+    margin: 0 17px;
+    .linkRedes {
+        background-color: #0B0B0B;
+        color: white;
+        display: flex;
+        flex-direction: column;
+
+        a {
+            background-color: #0B0B0B;
+            margin-bottom: 16px;
+            text-decoration: none;
+            color: white;
+        }
+    }
+}
+
+.legenda {
+    text-align: center;
+    padding: 2% 5%;
+    border-top: 1px solid black;
+}
+
+@media (max-width: 900px){
+    footer{
+          
+    .footerCima {
+          //font-size: 0.75rem;
+        line-height: 1.4;
+        display: flex;
+        //justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 2.7% 5%;
+        }
+    }
+}
